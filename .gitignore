@@ -1,0 +1,33 @@
+# Python & virtual environments
+.venv/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter & training logs
+.ipynb_checkpoints/
+catboost_info/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+
+# Competition raw datasets, intermediate artifacts & serialized weights (Kaggle / Google Drive)
+task_*/data/
+task_*/artifacts/
+task_*/models/
+
+# Large binary / serialized model & array guardrails (>100 MB GitHub limit)
+*.pt
+*.pth
+*.pkl
+*.cbm
+*.npz
+*.npy
+*.parquet
+*.tar
+*.tar.gz
+*.zip
